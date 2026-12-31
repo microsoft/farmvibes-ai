@@ -66,6 +66,8 @@ description:
   long_description:
     The workflow fetches Sentinel-1 tiles that intersects with the Sentinel-2 products, downloads
     and preprocesses them, and produces Sentinel-1 rasters in the Sentinel-2 tiling system.
+    This workflow has two sources, so input_data must be a dictionary with the keys user_input
+    (time range) and s2_products (for example, the raster output of a Sentinel-2 preprocessing run).
   sources:
     user_input: Time range of interest.
     s2_products: Sentinel-2 products whose geometries are used to select Sentinel-1 tiles.
